@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research | SEMO Lab</title>
+<meta name="description" content="SEMO Lab: Systems for Energy &amp; Mobility Optimization">
+<link rel="icon" type="image/png" href="assets/tab.png?v=2980d1db">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=IBM+Plex+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/style.css?v=f138dee2">
+<script src="assets/site.js?v=9be294bf" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html"><img src="assets/mark.png" alt="" width="196" height="168"><div>SEMO Lab<span><b>S</b>ystems for <b>E</b>nergy &amp; <b>M</b>obility <b>O</b>ptimization</span></div></a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="member.html">Member</a></li>
+        <li><a href="research.html" aria-current="page">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="project.html">Project</a></li>
+        <li><a href="lab-life.html">Lab Life</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<div class="wrap"><div class="title"><h1>Research</h1><p>We study how energy and mobility systems are modeled, controlled and optimized.</p></div>
+<section class="row area" id="hydrogen">
+<h2>Hydrogen Energy Systems</h2>
+<p class="lead">Hydrogen has to be made, stored and used, and a decision in one part affects the others. We model these systems at several scales, from a single cell to a whole vehicle, and use optimal control to run them efficiently and make them last longer.</p>
+<figure class="drawing"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 488.4" role="img" aria-label="Hydrogen made by water electrolysis with solar power and in a second plant, stored in a ball tank, and used in a fuel cell stack and a fuel cell vehicle"><image href="assets/fig-hydrogen.jpg?v=238111bb" y="-60.2" width="1000" height="625.0"/><g class="lw"><path d="M99.5 37.0L451.4 37.0" fill="none" stroke="#04754f" stroke-width="1.4" /><text x="275.5" y="28.7" text-anchor="middle" font-size="15" font-weight="600" fill="#04754f">Production</text><path d="M476.9 37.0L620.4 37.0" fill="none" stroke="#04754f" stroke-width="1.4" /><text x="548.6" y="28.7" text-anchor="middle" font-size="15" font-weight="600" fill="#04754f">Storage</text><path d="M636.6 37.0L893.5 37.0" fill="none" stroke="#04754f" stroke-width="1.4" /><text x="765.0" y="28.7" text-anchor="middle" font-size="15" font-weight="600" fill="#04754f">Use</text><text x="194.4" y="419.4" text-anchor="middle" font-size="15" font-weight="400" fill="#18201d">Water electrolysis</text><text x="615.7" y="416.7" text-anchor="middle" font-size="15" font-weight="400" fill="#18201d">Fuel cell stack</text><text x="759.3" y="112.0" text-anchor="middle" font-size="15" font-weight="400" fill="#18201d">Fuel cell vehicle</text></g><g class="ln"><path d="M99.5 41.7L451.4 41.7" fill="none" stroke="#04754f" stroke-width="2.4" /><text x="275.5" y="33.3" text-anchor="middle" font-size="31" font-weight="600" fill="#04754f">Production</text><path d="M476.9 41.7L620.4 41.7" fill="none" stroke="#04754f" stroke-width="2.4" /><text x="548.6" y="33.3" text-anchor="middle" font-size="31" font-weight="600" fill="#04754f">Storage</text><path d="M636.6 41.7L893.5 41.7" fill="none" stroke="#04754f" stroke-width="2.4" /><text x="765.0" y="33.3" text-anchor="middle" font-size="31" font-weight="600" fill="#04754f">Use</text><text x="203.7" y="430.6" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Water electrolysis</text><text x="588.0" y="449.1" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Fuel cell stack</text><text x="768.5" y="112.0" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Fuel cell vehicle</text></g></svg><figcaption>Hydrogen from production to use. It can be made in several ways, stored, and then used in a fuel cell. We study how to run these parts together. The equipment is illustrative.</figcaption></figure>
+<div class="prose">
+<h3>Clean hydrogen production</h3>
+<p>Hydrogen can be made in many ways, and each has its own cost, efficiency and limits. We study clean production, including water electrolysis, and how it fits with the way hydrogen is stored and used.</p>
+<h3>Fuel cell operation and durability</h3>
+<p>A fuel cell wears out faster when its load changes quickly or stays high. We study how to run it together with a battery, so that it lasts longer while fuel use stays low. The question is the same for vehicles and for other systems powered by fuel cells.</p>
+<p class="refs"><a href="https://doi.org/10.1016/j.apenergy.2025.126246">Applied Energy 2025</a>, <a href="https://doi.org/10.23919/ACC60939.2024.10644649">ACC 2024</a></p>
+<h3>Thermal management</h3>
+<p>Fuel cells, batteries and motors work best at different temperatures, and cooling one affects the others. We model the whole thermal system, check the model against real data, and use it to study how heat should be managed.</p>
+<p class="refs"><a href="https://doi.org/10.1016/j.enconman.2026.121700">Energy Conversion and Management 2026</a></p>
+<h3>Modeling inside the cell</h3>
+<p>What happens inside a fuel cell is hard to measure. Gas, water and heat move through very thin layers, and too much water can block the gas. We combine physics with machine learning to estimate what sensors cannot see.</p>
+<p class="refs"><a href="https://doi.org/10.1016/j.ijheatmasstransfer.2026.128702">Int. J. Heat and Mass Transfer 2026</a></p>
+</div>
+</section>
+<section class="row area" id="mobility">
+<h2>Mobility Control</h2>
+<p class="lead">Traffic, terrain, load and wear keep changing while a robot or a vehicle is running. Rules tuned in advance cannot cover every case, so the controller itself has to be intelligent. We combine learning from data with optimal control, so that a machine can adapt to new situations and still stay within its physical limits.</p>
+<figure class="drawing side"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550.0" role="img" aria-label="Electric vehicle, mobile robot arm and legged robot, each with several candidate paths in gray and one chosen path in green"><image href="assets/fig-mobility.jpg?v=8ccdfca5" y="-62.5" width="1000" height="625.0"/><g class="lw"><text x="256.2" y="45.0" text-anchor="middle" font-size="18" font-weight="400" fill="#18201d">Electric vehicle</text><text x="656.2" y="70.0" text-anchor="middle" font-size="18" font-weight="400" fill="#18201d">Mobile robot arm</text><text x="232.5" y="431.2" text-anchor="middle" font-size="18" font-weight="400" fill="#18201d">Legged robot</text><text x="632.5" y="476.2" text-anchor="middle" font-size="18" font-weight="400" fill="#04754f">Chosen path</text><text x="840.6" y="448.8" text-anchor="middle" font-size="18" font-weight="400" fill="#56625d">Candidate paths</text></g><g class="ln"><text x="256.2" y="45.0" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Electric vehicle</text><text x="662.5" y="65.6" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Mobile robot arm</text><text x="232.5" y="440.6" text-anchor="middle" font-size="31" font-weight="400" fill="#18201d">Legged robot</text><text x="650.0" y="486.2" text-anchor="middle" font-size="31" font-weight="400" fill="#04754f">Chosen path</text><text x="865.6" y="455.0" text-anchor="middle" font-size="31" font-weight="400" fill="#56625d">Candidate paths</text></g></svg><figcaption>An electric vehicle and two robots. Each controller compares several candidate paths and follows the best one. The paths are illustrative.</figcaption></figure>
+<div class="prose">
+<h3>Robotics and intelligent mobility</h3>
+<p>Robots and new forms of mobility share space with people, and no two situations are the same. A controller has to understand what is around it and decide quickly. We study intelligent control that learns from data, together with optimal control that keeps the machine within safe limits.</p>
+<h3>Energy management</h3>
+<p>An electrified vehicle often has more than one source of power. How they share the work decides how much energy the vehicle uses and how long its parts last. The best choice depends on the road and the traffic ahead, which are never fully known. We combine learning and optimization to make this choice in real time.</p>
+<p class="refs"><a href="https://doi.org/10.1109/TITS.2024.3384358">IEEE T-ITS 2024</a>, <a href="https://doi.org/10.1109/ACCESS.2026.3726602">IEEE Access 2026</a></p>
+<h3>Vehicle component control</h3>
+<p>The motors, transmission and other components of a vehicle affect one another, so a command that suits one can disturb the rest. We control them together, so that the vehicle responds smoothly and wastes less energy. One example is gear shifting, where we coordinate the motors and choose the right moment to shift.</p>
+<p class="refs"><a href="https://doi.org/10.1109/TVT.2024.3468390">IEEE TVT 2025</a>, <a href="https://doi.org/10.1109/CCTA49430.2022.9966168">CCTA 2022</a></p>
+</div>
+</section>
+</div>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong>SEMO Lab</strong><br>Systems for Energy &amp; Mobility Optimization</p>
+    <p>567 Baekje-daero, Deokjin-gu, Jeonju-si<br>Jeonbuk-do 54896, Republic of Korea</p>
+    <p><a href="mailto:gy.park@jbnu.ac.kr">gy.park@jbnu.ac.kr</a></p>
+  </div>
+</footer>
+</body>
+</html>
